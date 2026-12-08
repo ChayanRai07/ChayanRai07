@@ -68,36 +68,6 @@ Git | GitHub | Postman | VS Code | Google Colab | Vercel | Figma
 
 ---
 
-### 🚀 Featured Projects
-
-**1. Job Catalyst**
- 
-AI-powered career development platform featuring:
-- AI Resume Builder and ATS optimization.
-- AI-powered cover letter generation.
-- Mock interview preparation.
-- Job market insights and analytics.
-
-**Tech:** Next.js, Tailwind CSS, NeonDB, Prisma, Clerk, Gemini API.
-
-**Live:** https://job-catalyst-rosy.vercel.app/
-
-**2. MindPeer**
-
-An AI-powered coaching and information monitoring platform.
-- AI-based document analysis and information extraction.
-- RAG-based conversational assistance.
-- Coach and client management with role-based access.
-- Progress tracking and analytics.
-
-**Tech:** React, Node.js, PostgreSQL, Gemini API, GPT-4o.
-
-**3. DITS AI**
-
-An AI-focused application exploring intelligent automation and AI-powered solutions.
-
----
-
 ### 📊 GitHub Statistics
 
 <div align="center">
